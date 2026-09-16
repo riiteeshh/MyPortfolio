@@ -150,6 +150,19 @@ export const PROJECTS: Project[] = [
     year: "2024 – Present",
     liveUrl: "https://sawaari-eta.vercel.app/",
   },
+  {
+    slug: "madtyper",
+    title: "MadTyper",
+    category: "Web",
+    summary:
+      "A no-login typing speed test with real-time multiplayer races: private rooms and public quick-match, live WPM/accuracy tracking, and a results graph.",
+    tier: "other",
+    status: "completed",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Pusher", "Zustand"],
+    year: "2026",
+    github: "https://github.com/riiteeshh/madType",
+    liveUrl: "https://mad-type.vercel.app/",
+  },
 ];
 
 export const FEATURED_PROJECTS = PROJECTS.filter((p) => p.tier === "featured");
