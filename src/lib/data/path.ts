@@ -30,7 +30,7 @@ export const MY_PATH: PathItem[] = [
     period: "2025 – Present",
     title: "Conversational AI at Ycotek",
     body: [
-      "As Senior Software Engineer at Ycotek, I've worked on both the frontend and backend of a conversational AI chat system for retail, and worked with data engineers to integrate LangChain and LangGraph into it.",
+      "As Senior Software Engineer at Ycotek, I've worked on both the frontend and backend of a conversational AI chat system for retail, and worked with data engineers to integrate LangChain and LangGraph into it. More recently I've started working closer to client requirements, learning to approach the work the way a forward deployed engineer would.",
       "Working with an AI system is different from working with typical software. There usually isn't a single line of logic to trace when something goes wrong. A model can have the right information and still answer incorrectly, or an agent can have the right tool and still call the wrong one. Adding more information doesn't always fix either problem. That's what pulled my attention from getting these systems shipped toward understanding what's actually happening underneath them.",
     ],
     tags: ["LangChain", "LangGraph", "Python"],
@@ -52,5 +52,14 @@ export const MY_PATH: PathItem[] = [
       "I'm currently exploring agentic AI and multi-agent coordination, knowledge representation, and information retrieval. The underlying interest is the same one: how a system's limitations can be understood and addressed, rather than papered over with more data.",
     ],
     tags: ["Agentic AI", "Multi-Agent Systems", "Reliable AI"],
+  },
+  {
+    period: "Now",
+    title: "Learning forward deployed engineering",
+    body: [
+      "Alongside that, I'm learning to work as a forward deployed engineer: working closer to clients, starting from their requirements rather than from the technology, and shaping AI systems around how their business actually runs.",
+      "It's the same lesson the RAG work taught me, applied to people instead of models. A system built for the wrong problem doesn't get better with more features, so the first job is understanding what the client actually needs.",
+    ],
+    tags: ["Forward Deployed Engineering", "Client Requirements", "Applied AI"],
   },
 ];

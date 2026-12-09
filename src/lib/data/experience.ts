@@ -13,6 +13,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
           "Working on backend functionality in Python, with a focus on API architecture and system performance.",
           "Working with data engineers to integrate LangChain and LangGraph into the system.",
           "Reviewing code and mentoring junior developers.",
+          "Learning to work as a forward deployed engineer: approaching client requirements directly and turning them into what the AI system needs to do.",
           "Currently going deeper into AI agents and multi-agent architectures, and studying for the Claude Certified Solution Architect certification alongside this work.",
         ],
       },

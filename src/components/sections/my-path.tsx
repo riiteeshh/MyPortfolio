@@ -1,4 +1,6 @@
 import { Container, SectionHeading } from "@/components/section-container";
+import { PathMarker } from "@/components/path-marker";
+import { PathSignal } from "@/components/path-signal";
 import { Reveal } from "@/components/reveal";
 import { MY_PATH } from "@/lib/data/path";
 
@@ -14,18 +16,17 @@ export function MyPath() {
           />
         </Reveal>
 
-        <ol className="relative border-l border-border">
+        <div className="relative">
+          <PathSignal />
+          <ol className="relative border-l border-border">
           {MY_PATH.map((item, i) => (
             <Reveal
               key={item.title}
               as="li"
               delay={Math.min(i, 3) * 80}
-              className="relative mb-10 pl-6 last:mb-0"
+              className="group/milestone relative mb-10 pl-6 last:mb-0"
             >
-              <span
-                className="absolute -left-[5px] mt-1.5 size-2.5 rounded-full bg-brand"
-                aria-hidden
-              />
+              <PathMarker />
               <p className="text-sm font-medium tracking-wide text-brand">
                 {item.period}
               </p>
@@ -42,7 +43,7 @@ export function MyPath() {
                   {item.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-sm border border-border px-2.5 py-0.5 text-xs text-muted-foreground"
+                      className="rounded-sm border border-border px-2.5 py-0.5 text-xs text-muted-foreground transition-colors duration-300 group-hover/milestone:border-brand/50 group-hover/milestone:text-foreground"
                     >
                       {tag}
                     </span>
@@ -51,7 +52,8 @@ export function MyPath() {
               )}
             </Reveal>
           ))}
-        </ol>
+          </ol>
+        </div>
       </Container>
     </section>
   );

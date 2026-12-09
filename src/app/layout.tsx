@@ -4,6 +4,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Toaster } from "@/components/ui/sonner";
+import { MotionProvider } from "@/components/motion-provider";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SiteNav } from "@/components/nav/site-nav";
 import { SiteFooter } from "@/components/nav/site-footer";
@@ -81,11 +82,13 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <SiteNav />
-          <main>
-            <RouteTransition>{children}</RouteTransition>
-          </main>
-          <SiteFooter />
+          <MotionProvider>
+            <SiteNav />
+            <main>
+              <RouteTransition>{children}</RouteTransition>
+            </main>
+            <SiteFooter />
+          </MotionProvider>
         </ThemeProvider>
         <SpeedInsights />
         <Analytics />
