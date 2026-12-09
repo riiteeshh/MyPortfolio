@@ -3,13 +3,15 @@ import Link from "next/link";
 import { ArrowRight, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/icons";
 import { Button } from "@/components/ui/button";
+import { HeroNetwork } from "@/components/hero-network";
 import { Container } from "@/components/section-container";
 import { SITE } from "@/lib/data/site";
 
 export function Hero() {
   return (
-    <section className="overflow-hidden border-b border-border/60 py-20 md:py-28">
-      <Container className="max-w-5xl">
+    <section className="relative isolate overflow-hidden border-b border-border/60 py-20 md:py-28">
+      <HeroNetwork />
+      <Container className="relative z-10 max-w-5xl">
         <div className="grid items-center gap-8 md:gap-12 md:grid-cols-[1.15fr_0.85fr]">
           <div className="order-2 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4 motion-safe:duration-700 md:order-1">
             <p className="text-sm font-medium tracking-wide text-brand">
@@ -23,7 +25,9 @@ export function Hero() {
             </p>
             <p className="mt-3 max-w-xl text-muted-foreground">
               Currently a Senior Software Engineer at Ycotek Nepal, working on
-              conversational AI. Increasingly interested in retrieval,
+              conversational AI and learning to work as a forward deployed
+              engineer, close to client requirements. Increasingly interested
+              in retrieval,
               knowledge representation, and how multi-agent systems
               coordinate.
             </p>
@@ -78,6 +82,7 @@ export function Hero() {
           </div>
 
           <div
+            data-hero-art
             className="order-1 relative mx-auto motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-6 motion-safe:duration-1000 motion-safe:delay-150 md:order-2"
             aria-hidden
           >
