@@ -10,6 +10,7 @@ import { SiteNav } from "@/components/nav/site-nav";
 import { SiteFooter } from "@/components/nav/site-footer";
 import { RouteTransition } from "@/components/route-transition";
 import { SITE } from "@/lib/data/site";
+import { IntroLoader, INTRO_SEEN_SCRIPT } from "@/introLoader";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -68,6 +69,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: INTRO_SEEN_SCRIPT }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_JSON_LD) }}
@@ -83,6 +85,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <MotionProvider>
+            <IntroLoader />
             <SiteNav />
             <main>
               <RouteTransition>{children}</RouteTransition>

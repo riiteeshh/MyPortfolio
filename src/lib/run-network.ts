@@ -25,10 +25,10 @@ interface NetworkState {
 }
 
 const MAX_PIXEL_RATIO = 2;
-const BRAND_VAR = "--brand";
+const NETWORK_COLOR_VAR = "--network";
 
-function brandColor() {
-  return getComputedStyle(document.documentElement).getPropertyValue(BRAND_VAR).trim();
+function networkColor() {
+  return getComputedStyle(document.documentElement).getPropertyValue(NETWORK_COLOR_VAR).trim();
 }
 
 function fitCanvas(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D, state: NetworkState) {
@@ -68,7 +68,7 @@ function createState(host: HTMLElement): NetworkState {
 function createRenderer(ctx: CanvasRenderingContext2D, scene: NetworkScene, state: NetworkState) {
   return () => {
     const anchors = scene.anchors();
-    drawNetwork(ctx, { ...state, anchors, color: brandColor() });
+    drawNetwork(ctx, { ...state, anchors, color: networkColor() });
     scene.onFrame(anchors, state.pointer);
   };
 }
